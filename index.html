@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <!--bootstrap css link-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!--include css file-->
+    <link href="style.css" rel="stylesheet">
+    <!--include font family-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<style>
+  .is-invalid {
+    border-color: #dc3545;
+    
+}
+.error-message {
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+
+.frame {
+    margin-bottom: 1.5rem; /* Pushes next section down */
+}
+
+#error-ranges {
+  display: block;
+   /* Increased space above the error */
+  /* Space below the error */
+  font-size: 14px;
+  color: red;
+  min-height: 20px;
+}
+
+
+</style>
+</head>
+<body>
+<!--navbar-->
+<nav style='background-color:white;' class="navbar bg-body-tertiary">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="logo.png" alt="" width="192" height="34">
+    </a>
+    <div class="insidenav">
+    <div class="feedback">Your feedback matters! Review us on</div>
+    <div class="google">
+        <img src="google.png" alt="" width="24.986px" height="25px">
+    </div>
+    <div class="text">4.8/5</div>
+    <div class="star">
+        <img src="star.png" width="26.437px" height="24.986px">
+    </div>
+    <div class="text2">4.9/5</div>
+<div class="glassdoor">
+     <img src="glassdoor.png" width="24.972px" height="24.986px">
+</div>
+<div class="text3">4.7/5</div>
+</div>
+  </div>
+</nav>
+
+<!-- interim -->
+<div class="belownav text-center">
+     <h2 class="form-heading "> Interim Feedback Form</h2>
+    </div>
+<form action="details.php" id="feedbackForm" method="POST">
+   <div class="d-flex justify-content-center">
+<div class="form-card">
+<div class="form-data">
+<div class="row g-3">
+  <div class="col-md-4">
+          <input type="text" class="form-control" id="name" name="name" placeholder="Your Name*" name='name'>
+          <div id="error-name" class="error-message text-danger"></div>
+        </div>
+  <div class="col-md-4">
+          <input type="email" class="form-control" id="email" name="email" placeholder="Your Email ID*"  name='email' >
+          <div id="error-email" class="error-message text-danger"></div>
+        </div>
+ <div class="col-md-4">
+          <input type="text" class="form-control" id="course_name" name="course_name" placeholder="Course Name*"  name='course_name'>
+          <div id="error-course_name" class="error-message text-danger"></div>
+        </div>
+        <div class="col-md-4">
+          <input type="text" class="form-control" id="trainer_name" name="trainer_name" placeholder="Your Trainer Name*" name='trainer_name' >
+          <div id="error-trainer_name" class="error-message text-danger"></div>
+        </div>
+               <div class="col-md-4">
+          <input type="date" class="form-control" id="date" name="date"  placeholder="Course Date*" name='date'>
+          <div id="error-date" class="error-message text-danger"></div>
+        </div>
+ 
+</div>
+</div>
+<br>
+<hr>
+<p class="performance">Please rate the trainer performance*</p>
+
+
+<div class="frame mb-3">
+    
+    <div class="range-item">
+        <p>Knowledge of the subject</p>
+<span class="range-value">Excellent</span>
+<!--RANGE SLIDER-->
+<input type="range" class="satisfaction-slider" id="point1" name="knowledge" value="0" max="25"  step="5" required>
+<div id="error-point1" class="error-message text-danger"></div>
+</div>
+
+      <div class="range-item">
+        <p>Ability to present the session in a logical manner</p>
+     <span class="range-value">Very Good</span >
+<!--RANGE SLIDER-->
+<input type="range" class="satisfaction-slider" id="point2" name="logical" value="0" max="25"  step="5" required>
+<div id="error-point2" class="error-message text-danger"></div>
+</div>
+
+
+      <div class="range-item">
+        <p>Ability to explain the concepts clearly</p>
+<span class="range-value">
+ Satisfactory
+</span>
+<!--RANGE SLIDER-->
+<input type="range" class="satisfaction-slider" id="point3" name="concepts" value="0" max="25"  step="5" required>
+<div id="error-point3" class="error-message text-danger"></div>
+</div>
+    
+     <div class="range-item mb-2 mt-6">
+        <p>Ability to engage the participants during the session</p>
+<span  class="range-value">
+Need Improvement
+</span>
+<!--RANGE SLIDER-->
+<input type="range" class="satisfaction-slider" id="point4" name="participants" value="0" max="25"  step="5" required>
+<div id="error-point4" class="error-message text-danger"></div>   
+</div>
+  
+   <!-- Error message for all sliders -->
+<!-- <div id="error-ranges" class="text-danger" style="font-size:14px;"></div> -->
+
+
+</div>
+
+<div class="summary">
+
+  <div class="overall"> 
+    <div class="Feedback">Overall Feedback Summary*</div>
+      <!-- <input  class="yourname" type="text" placeholder="Trainer Name*" name='trainer_name' >
+      <div id="error-overall_trainer_name" class="error-message text-danger"></div> -->
+      <!-- <input class="yourname form-control" type="text" id="overall_trainer_name" placeholder="Trainer Name*"> -->
+<!-- <div id="error-overall_trainer_name" class="error-message text-danger"></div> -->
+
+   </div>
+
+   <div class="improvement">
+    Any improvements you would like to suggest based on session done so far
+   </div>
+
+   <!-- <div class="comments"> -->
+    <!-- <div class="writecomment"> -->
+
+      <textarea class="comments" rows="4" placeholder="Comments" name='comments'></textarea>
+
+
+
+
+    <!-- </div> -->
+   <!-- </div> -->
+   <div class="">
+    <div class="details">
+      <label>
+       <input type="checkbox" name='agree' value="yes" style="accent-color: green;" required />
+     I agree to publish this feedback on InfosecTrain website and its social media channels.</div>
+  </label>
+      <button type="submit">SUBMIT NOW</button>
+    
+    </div>
+   </div>
+</div>
+</div>
+
+
+</form>
+
+<!--js link-->
+<script src="script.js"></script>
+<!--bootstrap js link-->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+
+<script>
+document.getElementById("feedbackForm").addEventListener("submit", function(e) {
+    e.preventDefault(); // Prevent page reload
+
+    let hasError = false;
+
+    const fields = [
+        { id: "name", message: "Please enter your name." },
+        { id: "email", message: "Please enter your email." },
+        { id: "course_name", message: "Please enter the course name." },
+        { id: "trainer_name", message: "Please enter the trainer's name." },
+        { id: "date", message: "Please select a date." },
+        
+    ];
+
+    // Clear previous errors + attach input listeners
+    fields.forEach(field => {
+        const input = document.getElementById(field.id);
+        const errorDiv = document.getElementById("error-" + field.id);
+        errorDiv.textContent = "";
+        input.classList.remove("is-invalid");
+
+        input.addEventListener("input", () => {
+            if (input.value.trim() !== "") {
+                errorDiv.textContent = "";
+                input.classList.remove("is-invalid");
+            }
+        });
+    });
+
+    // Validate text fields
+    fields.forEach(field => {
+        const input = document.getElementById(field.id);
+        const errorDiv = document.getElementById("error-" + field.id);
+        const value = input.value.trim();
+
+        if (!value) {
+            errorDiv.textContent = field.message;
+            input.classList.add("is-invalid");
+            hasError = true;
+        }
+    });
+
+    // Validate range sliders
+    const sliderIds = ["point1", "point2", "point3", "point4"];
+    // const rangeErrorDiv = document.getElementById("error-ranges");
+    let allSlidersFilled = true;
+
+    sliderIds.forEach(id => {
+        const slider = document.getElementById(id);
+           const errorDiv = document.getElementById("error-" + id);
+
+        if (slider.value === "0") {
+                  errorDiv.textContent = "Please rate this field.";
+            allSlidersFilled = false;
+             hasError = true;
+        }
+         });
+      
+    // if (!allSlidersFilled) {
+    //     rangeErrorDiv.textContent = "Please rate all trainer performance questions.";
+    //     hasError = true;
+    // } else {
+    //     rangeErrorDiv.textContent = "";
+    // }
+
+   
+    if (hasError) return; // Stop submission if any error
+
+    // document.getElementById("trainer_name").value = document.getElementById("overall_trainer_name").value;
+
+    // Submit form via fetch
+    const formData = new FormData(this);
+    fetch("details.php", {
+        method: "POST",
+        body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.status === "success") {
+            alert(data.message);
+            document.getElementById("feedbackForm").reset(); // Clear form
+        } else {
+            alert( data.message || "Something went wrong.");
+        }
+    })
+    .catch(error => {
+        console.error("Error:", error);
+        alert("An error occurred while submitting feedback.");
+    });
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+    const sliderIds = ["point1", "point2", "point3", "point4"];
+
+    sliderIds.forEach(id => {
+        const slider = document.getElementById(id);
+        const errorDiv = document.getElementById("error-" + id);
+
+        // When the user moves the slider, check and remove error instantly
+        slider.addEventListener("input", () => {
+            if (slider.value.trim() !== "0") {
+                errorDiv.textContent = "";
+                slider.classList.remove("is-invalid"); // optional visual styling
+            }
+        });
+    });
+});
+
+
+</script>
+
+</body>
+</html>

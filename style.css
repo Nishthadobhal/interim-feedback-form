@@ -1,0 +1,364 @@
+body {
+  background-color: #f6f6f6;
+  font-family: 'Roboto', sans-serif;
+}
+/* navbar */
+.navbar{
+    border:1px solid #D9D9D9;
+
+}
+.feedback{
+    color: var(--DARK-GREY, #484848);
+font-family: "Nunito Sans";
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
+.text1 .text2 .text3{
+    color: var(--DARK-GREY, #484848);
+font-family: "Nunito Sans";
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
+.insidenav{
+    display: inline-flex;
+align-items: center;
+gap: 20px;
+}
+
+/* below navbar */
+
+  .belownav {
+  display: flex;
+  justify-content: center;
+  padding: 20px 10px;
+}
+
+ .form-heading {
+  font-size: 28px;
+  font-weight: 700;
+  color: #080808;
+  margin:24px; /* Top spacing for better visual */
+}
+ .form-data .form-control {
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: #f6f6f6;
+  border: 1px solid #d9d9d9;
+}
+.form-card {
+  width: 100%;
+  max-width: 960px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  height:auto;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.performance{
+    color: var(--BG-DARK, #080808);
+/* Desktop Typo/992px-H3 */
+font-family: "Nunito Sans";
+font-size: 18px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
+.frame{
+    width:754px;
+    /* height:632px; */
+    /* gap:24px; */
+}
+/* .knowledge span{
+padding: 12px 16px;
+align-items: center;
+gap: 10px;
+border-radius: 30px;
+background: var(--SUCCESS, #00A538);
+} */
+.ability {
+    margin-top: 44px;
+}
+/* .ability span{
+    padding: 12px 16px;
+align-items: center;
+gap: 10px;
+    border-radius: 30px;
+background: #92BB18;
+} */
+.concepts{
+    margin-top: 44px;
+}
+/* .concepts span{
+       padding: 12px 16px;
+align-items: center;
+gap: 10px;
+    border-radius: 30px;
+background: #FC0;
+} */
+.engage{
+    margin-top: 44px;
+}
+/* .engage span{
+    padding: 12px 16px;
+align-items: center;
+gap: 10px;
+    border-radius: 30px;
+border: 1px solid var(--BORDER-GREY, #D9D9D9);
+background: #FF6400;
+} */
+
+span{
+    padding-top: 16px;
+    padding-bottom: 16px; }
+    .range-item{
+            width: 886px;
+    }
+.satisfaction-slider {
+  /* width:890px; */
+  appearance: none;
+  height: 8px;
+  border-radius: 5px;
+  background: #d9d9d9;
+  margin-top: 30px;
+}
+.range-value {
+  display: inline-block;
+  margin-left: 10px;
+  background-color: #eee;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+/* .range-item {
+  margin-bottom: 10px;
+} */
+
+.range-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 36px;
+}
+
+@media (max-width:768px) {
+    form .range-item {
+        margin-bottom: 24px;
+    }
+}
+ .range-item span {
+    border-radius: 30px;
+    /* border: 1px solid #D9D9D9; */
+    background: #F6F6F6;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+input[type="range"] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 5px;
+    background: #D9D9D9;
+    outline: none;
+    border-radius: 5px;
+    /* overflow: hidden; */
+    transition: background 0.3s ease;
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 35px;
+    height: 35px;
+    background: var(--thumb-image) no-repeat center;
+    /* border: 2px solid #ffffff; */
+    border-radius: 35px;
+    background-size: cover;
+    outline: none;
+    cursor: pointer;
+    /* margin-top: -15px; Adjust to align the thumb vertically */
+}
+
+input[type="range"]::-moz-range-thumb {
+    width: 35px;
+    height: 35px;
+    background: var(--thumb-image) no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+}
+.summary{
+    margin-top: 24px;
+    /* display: flex; */
+width: 754px;
+height:312px;
+align-items: center;
+gap: 16px;
+
+}
+.overall{
+width: 886px;
+gap: 45px;
+/* margin-top: 78px !important; */
+
+
+display: flex;
+height:46px;
+align-items: center;
+
+}
+.feedback{
+  flex: 1 0 0;
+   width: 369px;
+    height:22px;
+        color: var(--DARK-GREY, #484848); 
+    font-family: "Nunito Sans";
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+
+}
+.yourname {
+    width: 369px;
+    height:46px;
+display: flex;
+padding: 12px 16px;
+align-items: center;
+gap: 10px;
+flex: 1 0 0;
+border-radius: 8px;
+border: 1px solid var(--BORDER-GREY, #D9D9D9);
+background: var(--GREY, #F6F6F6);
+}
+.yourname p{
+    width:86px;
+    height:22px;
+    color: var(--DARK-GREY, #484848);
+font-family: "Nunito Sans";
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.improvement{
+    margin-top: 24px;
+    width: 754px;
+    height: 25px;
+    color: var(--BG-DARK, #080808);
+
+/* Desktop Typo/992px-H3 */
+font-family: "Nunito Sans";
+font-size: 18px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+align-self: stretch;
+margin-bottom: 16px;
+}
+.comments{
+        width: 896px;
+/* width:754px; */
+height: 134px;
+    display: flex;
+padding: 12px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+align-self: stretch;
+border-radius: 8px;
+border: 1px solid var(--BORDER-GREY, #D9D9D9);
+background: var(--WHITE, #FFF);
+}
+.writecomment{
+    width:730px;
+    height:110px;
+    color: var(--DARK-GREY, #484848);
+font-family: "Nunito Sans";
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+flex: 1 0 0;
+}
+.submit{
+    margin-top: 24px;
+    height: 43px;
+    width:754px;
+  /* display: flex; */
+align-items: center;
+gap: 24px;
+align-self: stretch;  
+}
+.details{
+        padding-bottom: 35px;
+    width:560px;
+    height: 19px;
+color: var(--DARK-GREY, #484848);
+font-family: "Nunito Sans";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+flex: 1 0 0;
+}
+/* .checkbox{
+    width: 16px;
+height: 16px;
+aspect-ratio: 1/1;
+} */
+ .submitbtn{
+    width: 142px;
+    height: 43px;
+    display: flex;
+padding: 12px 24px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+border-radius: 8px;
+background: var(--BUTTON-GRADIENT, linear-gradient(90deg, #FF8A00 0%, #E50914 100%));
+ }
+ /* .submitbtn button{
+    width: 94px;
+    height: 19px;
+    color: var(--WHITE, #FFF);
+text-align: center;
+
+font-family: "Nunito Sans";
+font-size: 14px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+text-transform: uppercase;
+ } */
+  button{
+   
+  border: none;
+  outline: none;
+    display: flex;
+padding: 12px 24px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+border-radius: 8px;
+background: var(--BUTTON-GRADIENT, linear-gradient(90deg, #FF8A00 0%, #E50914 100%));
+color: var(--WHITE, #FFF);
+text-align: center;
+
+/* CTA-BTN/Desktop */
+font-family: "Nunito Sans";
+font-size: 14px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+text-transform: uppercase;
+  }
